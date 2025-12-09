@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reviews - Poetry by Mo</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body { font-family: Georgia, serif; background-color: #fffaf0; }
+    .card h5 { font-weight: bold; }
+    .card-text { line-height: 1.6; font-size: 1.1rem; }
+    .featured-card { transition: transform 0.3s; }
+    .featured-card:hover { transform: translateY(-5px); }
+    .review-card { background: linear-gradient(145deg,#fffaf0,#fff3e0); border-radius:15px; }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-md navbar-light bg-light">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">Poetry by Mo</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Poems</a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="nature-poems.html">Nature Poems</a></li>
+              <li><a class="dropdown-item" href="inspirational-poems.html">Inspirational Poems</a></li>
+            </ul>
+          </li>
+          <li class="nav-item"><a class="nav-link active" href="reviews.html">Reviews</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <header class="text-center py-5 mb-4" style="background-color:#ffe0b2;">
+    <div class="container">
+      <h1 class="display-5">Reviews</h1>
+      <p class="lead">See what readers are saying about Mo's poetry.</p>
+    </div>
+  </header>
+
+  
+  <!-- Reviews Section -->
+  <div class="container my-5">
+    <div class="row">
+      <!-- Review 1 -->
+      <div class="col-md-6 mb-4">
+        <div class="card p-4 shadow-lg review-card">
+          <h5 class="mb-3" style="color:#bf360c;">Alex P.</h5>
+          <p>
+            “Mo's poems are incredibly moving. The imagery in the Nature Poems made me feel like I was walking through a forest. Truly inspiring!”
+          </p>
+          <p class="text-muted">Rating: ★★★★★</p>
+        </div>
+      </div>
+      <!-- Review 2 -->
+      <div class="col-md-6 mb-4">
+        <div class="card p-4 shadow-lg review-card">
+          <h5 class="mb-3" style="color:#bf360c;">Jordan S.</h5>
+          <p>
+            “I read Brand New Day during a tough week, and it completely lifted my spirits. The pacing and emotion are perfect. Highly recommend!”
+          </p>
+          <p class="text-muted">Rating: ★★★★★</p>
+        </div>
+      </div>
+      <!-- Review 3 -->
+      <div class="col-md-6 mb-4">
+        <div class="card p-4 shadow-lg review-card">
+          <h5 class="mb-3" style="color:#bf360c;">Taylor R.</h5>
+          <p>
+            “The Ocean poem is breathtaking. Mo captures the fluidity and power of nature in a way that few poets can. Beautiful work.”
+          </p>
+          <p class="text-muted">Rating: ★★★★☆</p>
+        </div>
+      </div>
+      <!-- Review 4 -->
+      <div class="col-md-6 mb-4">
+        <div class="card p-4 shadow-lg review-card">
+          <h5 class="mb-3" style="color:#bf360c;">Sam K.</h5>
+          <p>
+            “I love how accessible and yet profound Mo's poetry is. Every piece resonates with the heart. Looking forward to more poems!”
+          </p>
+          <p class="text-muted">Rating: ★★★★★</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="bg-dark text-light text-center py-3 mt-auto">
+    &copy; 2025 Mo | <a href="terms.html" class="text-light">Terms of Use</a> | <a href="privacy.html" class="text-light">Privacy Policy</a>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+
+<!-- DEVELOPER: Mo Opeyemi-Ajayi, IS117 007, Fall 2025 ->

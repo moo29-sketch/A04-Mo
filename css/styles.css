@@ -1,0 +1,6 @@
+body { font-family: "Segoe UI", Roboto, Arial, sans-serif; background:#fffaf6; color:#222; }
+header.display-4 { font-family: Georgia, "Times New Roman", serif; }
+.card-img-top { height: 200px; object-fit: cover; }
+footer { position: relative; }
+
+/* DEVELOPER: Mo Opeyemi-Ajayi, IS117 007, Fall 2025 */
